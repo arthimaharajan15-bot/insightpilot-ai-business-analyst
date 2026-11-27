@@ -1,0 +1,10 @@
+product_id,product_name,category,sub_category,unit_price,margin_ratio
+1,Paper Model 1,Office Supplies,Paper,28.0,0.35
+2,Binders Model 2,Office Supplies,Binders,42.0,0.3
+3,Storage Model 3,Office Supplies,Storage,75.0,0.25
+4,Chairs Model 4,Furniture,Chairs,260.0,0.22
+5,Tables Model 5,Furniture,Tables,480.0,0.16
+6,Bookcases Model 6,Furniture,Bookcases,340.0,0.18
+7,Phones Model 7,Technology,Phones,520.0,0.28
+8,Accessories Model 8,Technology,Accessories,85.0,0.38
+9,Monitors Model 9,Technology,Monitors,310.0,0.26
